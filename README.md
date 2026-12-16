@@ -1,27 +1,32 @@
-<img src="img/Hello world.png" alt="Man sitting at his computer in space">
+# Hi, I'm Håvard 👋
 
-Hello world! I’m a front-end student at Noroff vocational school.
+I'm a frontend developer based in Oslo, Norway, with a
+background in social anthropology and professional
+experience in workforce management and data analysis.
 
-🔭 I’m currently working on my <a href="https://cozy-cocada-a30977.netlify.app/">portfolio</a>
+I'm interested in the intersection of technology,
+design and human behaviour.
 
+## Technologies and tools
 
-<img src="img/myskills.png" alt="My skills">
+- HTML, CSS, JavaScript and TypeScript
+- React, Bootstrap, Tailwind CSS and Sass
+- Node.js, Express and MySQL
+- Git, GitHub and Power BI
 
-- Html
-- Css
-- Javascript
-- Wordpress
-- Adobe XD
-  
+## Selected projects
 
-<img src="img/contact.png" alt="Contact">
+- [Portfolio](https://portfolio-havard.netlify.app/)
+  – My personal frontend portfolio.
+- [Holidaze](https://github.com/Havard52/holidaze)
+  – Accommodation booking platform.
+- [Auction Network Society](https://github.com/Havard52/Semester-Project-2)
+  – Online auction platform.
+- [ShaRecipes](https://github.com/Havard52/css-frameworks-ca)
+  – Social recipe-sharing platform.
 
-E-mail: vavik13304@gmail.com
+## Currently interested in
 
-Phone: +47 97 60 31 28
-
-<a href="www.linkedin.com/in/håvard-vavik-9a0401126">Linkedin</a>
-
-
-
+Frontend development, UX design, data analysis
+and digital process improvement.
 
